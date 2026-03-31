@@ -1,0 +1,146 @@
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/hero.css");
+@import url("components/cards.css");
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f6ff;
+  margin: 0;
+  text-align: center;
+}
+
+
+header {
+  margin-bottom: 30px;
+}
+
+
+h1 {
+  color: #6C63FF;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+
+h2, h3 {
+    font-family: 'Lora', serif; /* élégant et lisible */
+    font-weight: 600;
+    color: #FF8C42;
+}
+
+section {
+  margin: 50px 0;
+}
+
+
+
+.how-it-works {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fdfdfd; 
+}
+
+
+.steps-container {
+    display: flex;
+    justify-content: center; 
+    gap: 30px; 
+    max-width: 1000px;
+    margin: 40px auto; 
+}
+
+.step {
+    flex: 1; 
+    padding: 20px;
+}
+
+/
+.icon {
+    font-size: 40px; 
+    color: #6366f1; 
+    margin-bottom: 15px;
+}
+
+.step h3 {
+    color: #f48c42; 
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .steps-container {
+        flex-direction: column;
+    }
+}
+
+
+.why-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9; 
+    text-align: center;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+    flex: 1;
+    min-width: 280px;
+    transition: transform 0.3s ease; 
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+}
+
+.icon-small {
+    font-size: 25px;
+    color: #f48c42; 
+    margin-bottom: 15px;
+}
+
+
+.testimonials {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.testimonial-box {
+    max-width: 400px;
+    font-style: italic;
+    position: relative;
+    padding: 20px;
+}
+
+
+.testimonial-box::before {
+    content: "\201C"; 
+    font-size: 50px;
+    color: #6366f1; 
+    opacity: 0.2;
+    position: absolute;
+    top: -10px;
+    left: 0;
+}

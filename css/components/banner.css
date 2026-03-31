@@ -1,0 +1,35 @@
+.banner {
+  background: linear-gradient(135deg, #FF6F61, #FFB347); 
+  color: white;
+  padding: 80px 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3); 
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  position: relative;
+  z-index: 10;
+  overflow: hidden;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+
+.banner h1 {
+  font-size: 3.5em;
+  margin: 0;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+
+.banner p {
+  font-size: 1.5em;
+  margin-top: 15px;
+  opacity: 0.95;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}

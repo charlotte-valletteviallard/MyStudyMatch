@@ -1,0 +1,12 @@
+hero.css
+
+.hero h2 {
+  color: #FF7A3D;
+  font-size: 36px;
+  font-family: 'Lora', serif;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+}
